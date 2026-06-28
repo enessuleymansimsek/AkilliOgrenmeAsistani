@@ -5,3 +5,4 @@ venv/
 .env
 .vscode/
 ogrenci_verileri*.json
+*.rar
